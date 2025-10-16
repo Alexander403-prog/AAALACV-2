@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Servicios - Asociación de Agentes Aduanales de Lázaro Cárdenas</title>
+  <style>
+    :root {
+      --primario: #2795c0;
+      --secundario: #f2b632;
+      --gris: #f5f5f5;
+      --texto: #333;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", sans-serif;
+    }
+
+    body {
+      background: var(--gris);
+      color: var(--texto);
+      scroll-behavior: smooth;
+    }
+
+    /* HEADER */
+    header {
+      background: linear-gradient(90deg, #2795c0, #2795c0);
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0.5rem 3rem;
+      position: fixed;
+      width: 100%;
+      height: 110px;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    }
+
+    header img {
+      height: 100px;
+      margin-right: 25px;
+      object-fit: contain;
+      border-radius: 10px;
+      transition: transform 0.3s ease, filter 0.3s ease;
+    }
+
+    header img:hover {
+      transform: scale(1.05);
+      filter: drop-shadow(0 0 6px rgba(255, 255, 255, 0.6));
+    }
+
+    header h1 {
+      font-size: 1.7rem;
+      display: inline-block;
+      max-width: 500px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 2rem;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 1rem;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: var(--secundario);
+    }
+
+    .menu-btn {
+      display: none;
+      cursor: pointer;
+      font-size: 1.8rem;
+    }
+
+    main {
+      margin-top: 140px;
+      max-width: 1000px;
+      margin-left: auto;
+      margin-right: auto;
+      padding: 2rem;
+      text-align: center;
+    }
+
+    /* SECCIÓN SERVICIOS */
+    h2 {
+      color: var(--primario);
+      font-size: 2rem;
+      margin-bottom: 1rem;
+    }
+
+    p.intro {
+      font-size: 1.1rem;
+      margin-bottom: 2rem;
+    }
+
+    .contenedor-horizontal {
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+      gap: 2rem;
+    }
+
+    .bloque {
+      background: white;
+      border-left: 6px solid var(--primario);
+      border-radius: 10px;
+      padding: 1.5rem;
+      width: 30%;
+      min-width: 280px;
+      text-align: left;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease;
+    }
+
+    .bloque:hover {
+      transform: translateY(-5px);
+    }
+
+    .bloque h3 {
+      color: var(--primario);
+      margin-bottom: 0.8rem;
+    }
+
+    footer {
+      background: var(--primario);
+      color: white;
+      text-align: center;
+      padding: 1.5rem;
+      margin-top: 3rem;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 768px) {
+      nav ul {
+        flex-direction: column;
+        background: var(--primario);
+        position: absolute;
+        top: 110px;
+        right: 0;
+        width: 220px;
+        display: none;
+        padding: 1rem;
+        border-radius: 0 0 0 15px;
+      }
+
+      nav ul.active {
+        display: flex;
+      }
+
+      .menu-btn {
+        display: block;
+      }
+
+      header h1 {
+        font-size: 1.2rem;
+        max-width: 300px;
+      }
+
+      header img {
+        height: 80px;
+      }
+
+      .contenedor-horizontal {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .bloque {
+        width: 90%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div style="display: flex; align-items: center;">
+      <img src="imagenes/Logo.png" alt="Logo Asociación">
+      <h1>Asociación de Agentes Aduanales de Lázaro Cárdenas</h1>
+    </div>
+    <div class="menu-btn" id="menu-btn">☰</div>
+    <nav>
+      <ul id="menu">
+        <li><a href="Main.html">Inicio</a></li>
+        <li><a href="quienes.html">Quiénes Somos</a></li>
+        <li><a href="servicios.html">Servicios</a></li>
+        <li><a href="requisitos.html">Requisitos</a></li>
+        <li><a href="contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Servicios</h2>
+    <p class="intro">
+      Ofrecemos una amplia gama de servicios especializados para garantizar la eficiencia y seguridad en las operaciones de comercio exterior de nuestros asociados.
+    </p>
+
+    <div class="contenedor-horizontal">
+      <div class="bloque">
+        <h3>Asesoría en Trámites Aduanales</h3>
+        <p>Brindamos orientación profesional para la correcta gestión de trámites y documentación aduanal.</p>
+      </div>
+
+      <div class="bloque">
+        <h3>Venta de Sellos</h3>
+        <p>Facilitamos la adquisición de sellos oficiales necesarios para operaciones aduanales.</p>
+      </div>
+
+      <div class="bloque">
+        <h3>Modulación de Pedimentos</h3>
+        <p>Procesamos pedimentos de manera eficiente para agilizar la liberación de mercancías.</p>
+      </div>
+
+      <div class="bloque">
+        <h3>Prevalidador</h3>
+        <p>Validamos electrónicamente la información de tus pedimentos antes del despacho aduanal.</p>
+      </div>
+
+      <div class="bloque">
+        <h3>Reconocimiento Aduanero</h3>
+        <p>Supervisamos y apoyamos el proceso de revisión física de mercancías ante la aduana.</p>
+      </div>
+
+      <div class="bloque">
+        <h3>Asesorías Operativas</h3>
+        <p>Ofrecemos acompañamiento estratégico en operaciones logísticas y de comercio exterior.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2025 Asociación de Agentes Aduanales de Lázaro Cárdenas | Todos los derechos reservados</p>
+  </footer>
+
+  <script>
+    // Menú responsive
+    const menuBtn = document.getElementById('menu-btn');
+    const menu = document.getElementById('menu');
+    menuBtn.addEventListener('click', () => menu.classList.toggle('active'));
+    document.querySelectorAll('nav a').forEach(link => {
+      link.addEventListener('click', () => menu.classList.remove('active'));
+    });
+  </script>
+</body>
+</html>

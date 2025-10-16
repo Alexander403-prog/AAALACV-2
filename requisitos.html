@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Requisitos - Asociación de Agentes Aduanales</title>
+  <script src="https://kit.fontawesome.com/a2e0b2e1a6.js" crossorigin="anonymous"></script>
+  <style>
+    :root {
+      --primario: #2795c0;
+      --secundario: #f2b632;
+      --fondo: #f5f5f5;
+    }
+
+    body {
+      font-family: "Segoe UI", sans-serif;
+      margin: 0;
+      padding: 0;
+      background: var(--fondo);
+      color: #333;
+    }
+
+    /* === HEADER === */
+    header {
+      background: var(--primario);
+      color: white;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    }
+
+    header h1 {
+      font-size: 1.6rem;
+      margin: 0;
+    }
+
+    nav a {
+      color: white;
+      margin-left: 1.5rem;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: var(--secundario);
+    }
+
+    /* === SECCIÓN REQUISITOS === */
+    #requisitos {
+      background: white;
+      max-width: 1100px;
+      margin: 3rem auto;
+      border-radius: 15px;
+      padding: 3rem 2rem;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      text-align: center;
+    }
+
+    #requisitos h2 {
+      color: var(--primario);
+      margin-bottom: 2rem;
+      font-size: 2rem;
+    }
+
+    .requisitos-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2rem;
+      justify-items: center;
+      align-items: stretch;
+    }
+
+    .requisito {
+      background: #e9f7fb;
+      border: 2px solid #d1eff9;
+      border-radius: 12px;
+      padding: 1.5rem;
+      transition: transform 0.3s, box-shadow 0.3s;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      text-align: center;
+      height: 250px; /* altura uniforme */
+      width: 100%;
+      box-sizing: border-box;
+    }
+
+    .requisito:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    }
+
+    .icono {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 1rem;
+    }
+
+    .icono i {
+      font-size: 1.8rem;
+      color: var(--primario);
+      margin-bottom: 0.5rem;
+    }
+
+    .icono img {
+      width: 50px;
+      height: 50px;
+      object-fit: contain;
+    }
+
+    .requisito p {
+      font-size: 0.95rem;
+      color: #333;
+      font-weight: 500;
+      margin-top: 0.5rem;
+    }
+
+    /* === FOOTER === */
+    footer {
+      background: var(--primario);
+      color: white;
+      text-align: center;
+      padding: 1.5rem;
+      margin-top: 3rem;
+    }
+
+    /* === RESPONSIVE === */
+    @media (max-width: 900px) {
+      .requisitos-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 600px) {
+      .requisitos-grid {
+        grid-template-columns: 1fr;
+      }
+
+      header {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      nav {
+        margin-top: 0.5rem;
+      }
+
+      .requisito {
+        height: auto;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Requisitos</h1>
+    <nav>
+      <a href="Main.html"><i class="fas fa-home"></i> Inicio</a>
+      <a href="quienes.html"><i class="fas fa-users"></i> Quiénes Somos</a>
+      <a href="servicios.html"><i class="fas fa-briefcase"></i> Servicios</a>
+      <a href="requisitos.html"><i class="fas fa-clipboard-list"></i> Requisitos</a>
+      <a href="contacto.html"><i class="fas fa-envelope"></i> Contacto</a>
+    </nav>
+  </header>
+
+  <section id="requisitos">
+    <h2><i class="fas fa-clipboard-list"></i> Requisitos para unirse</h2>
+
+    <div class="requisitos-grid">
+
+      <!-- FILA 1 -->
+      <div class="requisito">
+        <div class="icono">
+          <i class="fas fa-file-signature"></i>
+          <img src="imagenes/carta.png" alt="Carta al presidente">
+        </div>
+        <p>Carta dirigida al presidente de la asociación</p>
+      </div>
+
+      <div class="requisito">
+        <div class="icono">
+          <i class="fas fa-coins"></i>
+          <img src="imagenes/metodo-de-pago.png" alt="Pago de inscripción">
+        </div>
+        <p>Pagar la inscripción correspondiente</p>
+      </div>
+
+      <div class="requisito">
+        <div class="icono">
+          <i class="fas fa-file-alt"></i>
+          <img src="imagenes/Copia.png" alt="Copia del DOF">
+        </div>
+        <p>Copia del Diario Oficial de la Federación</p>
+      </div>
+
+      <!-- FILA 2 -->
+      <div class="requisito">
+        <div class="icono">
+          <i class="fas fa-scroll"></i>
+          <img src="imagenes/ganador.png" alt="Constancia fiscal">
+        </div>
+        <p>Constancia de situación fiscal</p>
+      </div>
+
+      <div class="requisito">
+        <div class="icono">
+          <i class="fas fa-file-invoice-dollar"></i>
+          <img src="imagenes/marcador.png" alt="Cartas de referencia">
+        </div>
+        <p>Carta de referencia bancaria y una comercial</p>
+      </div>
+
+      <div class="requisito">
+        <div class="icono">
+          <i class="fas fa-id-card"></i>
+          <img src="imagenes/credenciales-personales.png" alt="CURP">
+        </div>
+        <p>CURP del agente aduanal</p>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Asociación de Agentes Aduanales de Lázaro Cárdenas | Todos los derechos reservados</p>
+  </footer>
+
+</body>
+</html>
